@@ -20,7 +20,7 @@ steps:
       - '-c'
       - |
         . /workspace/deploy-version.env
-        gcloud storage rsync --recursive --delete-unmatched-destination-objects ./dist "gs://esa-cfs-versions/web/$${VERSION}"
+        gcloud storage rsync --recursive --delete-unmatched-destination-objects --no-ignore-symlinks ./dist "gs://esa-cfs-versions/web/$${VERSION}"
   - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk:slim'
     id: 'setmeta'
     entrypoint: 'bash'

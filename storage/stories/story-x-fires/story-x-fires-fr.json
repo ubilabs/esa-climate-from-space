@@ -66,9 +66,9 @@
         "description": "Extreme fire events in October 2017"
       },
       "content": {
-        "scrollText1": "They used maps of land cover to identify highly flammable vegetation types and biomass to estimate fuel cload.",
+        "scrollText1": "They used maps of land cover to identify highly flammable vegetation types and biomass to estimate fuel load.",
         "scrollText2": "Soil moisture and land surface temperature datasets reveal the drought conditions that primed the landscape for fire.",
-        "scrollText3": "By stacking these variables, researchers can reconstruct the exact conditions that resulted in an extreme fire event that devaststed the landscape.",
+        "scrollText3": "By stacking these variables, researchers can reconstruct the exact conditions that resulted in an extreme fire event that devastated the landscape.",
         "scrollText4": "Four fires broke out on the afternoon of 17 June 2017 and spread rapidly, killing 66 people and injuring 253 by 24 June. 485 homes were destroyed and € 52 million of damage was caused to farms and other businesses.",
         "scrollText5": "The June fires burned a large area, but were not intense enough to be classified as extreme. In October another wave of fires was fanned by strong winds from Hurricane Ophelia. This extreme fire event led to an additional 45 deaths.",
         "labelLayer1": "Land Cover",
