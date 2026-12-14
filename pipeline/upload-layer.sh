@@ -19,6 +19,9 @@ BUCKET=${3:-esa-cfs-tiles}
 SOURCE="$(cd "$(dirname "$0")" && pwd)/workdir/files/upload"
 DESTINATION="gs://$BUCKET/$VERSION/$LAYER"
 MAX_ATTEMPTS=${MAX_ATTEMPTS:-50}
+# Keep macOS awake during the upload; caffeinate does not exist on Linux.
+KEEP_AWAKE="env"
+command -v caffeinate > /dev/null && KEEP_AWAKE="caffeinate -i"
 
 if [ -z "$VERSION" ]; then
   echo "Could not determine the layer version; pass it as the second argument." >&2
@@ -40,7 +43,7 @@ for attempt in $(seq 1 "$MAX_ATTEMPTS"); do
   echo "=== Attempt $attempt/$MAX_ATTEMPTS ($(date '+%Y-%m-%d %H:%M:%S'))"
   # --delete-unmatched-destination-objects removes leftovers of an older layer version,
   # like the DAG's upload task.
-  if caffeinate -i gcloud storage rsync --recursive --delete-unmatched-destination-objects \
+  if $KEEP_AWAKE gcloud storage rsync --recursive --delete-unmatched-destination-objects \
       "$SOURCE" "$DESTINATION"; then
     echo "=== Upload complete ($(date '+%Y-%m-%d %H:%M:%S'))"
     exit 0

@@ -63,6 +63,20 @@ gcloud compute instances create airflow --project $P --zone $Z --machine-type e2
 - **Long-running commands** keep running when the SSH session ends if started with `setsid nohup <command> > log 2>&1 < /dev/null &` (there is no `tmux`/`screen` on the VM). DAGs can be triggered from the command line too: `sudo docker exec pipeline-airflow-scheduler-1 airflow dags trigger <dag_id> --conf '{"max_files": 0, "output_bucket": "esa-cfs-tiles", "skip_downloads": false, "layer_version": "2.1.5"}'`.
 - **Test first** with `max_files: 2` and `output_bucket: esa-cfs-pipeline-output` before writing to the live bucket.
 
+### Uploading a layer outside of Airflow
+
+Large layers have many tiles, and the DAG's `upload.gcloud_upload` task can be interrupted (laptop sleep, network drops), which starts the whole upload again. Instead you can upload the prepared output with `/pipeline/upload-layer.sh`:
+
+```bash
+./pipeline/upload-layer.sh <layer_id.variable> [layer_version] [bucket]
+# e.g.
+./pipeline/upload-layer.sh vegetation.lai 2.1.5 esa-cfs-tiles
+```
+
+The script runs `gcloud storage rsync` from `pipeline/workdir/files/upload` to `gs://<bucket>/<layer_version>/<layer_id.variable>`. It skips files that are already uploaded and retries automatically, so rerunning it continues where it stopped. Like the DAG it removes objects in the destination that are not part of the new upload. The version defaults to the one in `package.json` and the bucket to `esa-cfs-tiles`.
+
+Requirements: the DAG's `upload.prepare_upload` task has succeeded, and you are logged in with `gcloud auth login`. On macOS the script keeps the machine awake with `caffeinate`, but it should still be on power with the lid open.
+
 When the tiles are uploaded, clean up so nothing keeps costing money:
 
 ```bash
