@@ -1,3 +1,25 @@
+## [2.1.6](https://github.com/ubilabs/esa-climate-from-space/compare/v2.1.5...v2.1.6) (2026-12-14)
+
+
+### Bug Fixes
+
+* **charts:** add charset meta tag to chart HTML files ([#2605](https://github.com/ubilabs/esa-climate-from-space/issues/2605)) ([88ac3de](https://github.com/ubilabs/esa-climate-from-space/commit/88ac3de4a21628ff410871983c333f695f4352ca))
+* **content-nav:** make sure update interval is cleared on unmount ([9d36231](https://github.com/ubilabs/esa-climate-from-space/commit/9d36231c02a8efda04c0ee78e272b4f18911384c))
+* **layer-icon:** restore layer icon ([b2a7162](https://github.com/ubilabs/esa-climate-from-space/commit/b2a7162e8150760e93d2f84f6c0e57cabb699f22))
+* make canvas full width ([2dfd3bd](https://github.com/ubilabs/esa-climate-from-space/commit/2dfd3bdc403a405f7d5b55e911b8250528c8bef2))
+* make text visible ([d8d9b66](https://github.com/ubilabs/esa-climate-from-space/commit/d8d9b66727c5668288a6f919d19000eb91170d9d))
+* **menu:** remove height restriction from menu container ([#2560](https://github.com/ubilabs/esa-climate-from-space/issues/2560)) ([4ecae1d](https://github.com/ubilabs/esa-climate-from-space/commit/4ecae1d38567133b1938ee2ff4d9b17505e0dc3a))
+* story padding not available ([b514a66](https://github.com/ubilabs/esa-climate-from-space/commit/b514a665f3933baefed79950e5baf839a4066fc7))
+* **story-markdown:** enhance iframe URL validation ([#2592](https://github.com/ubilabs/esa-climate-from-space/issues/2592)) ([cfa2f4e](https://github.com/ubilabs/esa-climate-from-space/commit/cfa2f4e0d37babe427fdb46295268fedd07a1aa6))
+
+
+### Features
+
+* **closing-screen:** add closing screen button ([056d23a](https://github.com/ubilabs/esa-climate-from-space/commit/056d23a55a79afac3b74d718929e3b7721da825a))
+* **content:** Auto content commit for layers ([2704010](https://github.com/ubilabs/esa-climate-from-space/commit/27040108f856f884ae0ddbb82a8ec1276bb7c472))
+* design review ([696ebf9](https://github.com/ubilabs/esa-climate-from-space/commit/696ebf99df35dff8d4bd2b83617e8feb5905cc56))
+* **layers:** add pipeline scripts for layer updating ([47f6dd1](https://github.com/ubilabs/esa-climate-from-space/commit/47f6dd13334bfed33b1f5b704baef10a36e13ab9))
+* **privacy:** add privacy note and integrate into app menu ([#2556](https://github.com/ubilabs/esa-climate-from-space/issues/2556)) ([efef52f](https://github.com/ubilabs/esa-climate-from-space/commit/efef52ff9e77ce76226a8c76e1737dbcb7ff61f2))
 ## [2.1.5](https://github.com/ubilabs/esa-climate-from-space/compare/v2.1.4...v2.1.5) (2026-09-14)
 ## [2.1.4](https://github.com/ubilabs/esa-climate-from-space/compare/v2.1.2...v2.1.4) (2026-09-14)
 
