@@ -1,3 +1,16 @@
+## [2.1.7](https://github.com/ubilabs/esa-climate-from-space/compare/v2.1.6...v2.1.7) (2026-12-15)
+
+
+### Bug Fixes
+
+* **cloudbuild:** fix failing cloud build ([c4459e9](https://github.com/ubilabs/esa-climate-from-space/commit/c4459e9e37e87412ae0925db380d4f48023337a9))
+* **content-nav:** make sure update interval is cleared on unmount ([e2e7252](https://github.com/ubilabs/esa-climate-from-space/commit/e2e7252681bbfda2b9a28599a8f06cafabdc133a))
+* **layer-icon:** restore layer icon ([6a69752](https://github.com/ubilabs/esa-climate-from-space/commit/6a69752e160ab1508d62e893da7246d4429f5853))
+* **menu:** remove height restriction from menu container ([#2561](https://github.com/ubilabs/esa-climate-from-space/issues/2561)) ([5a43ce2](https://github.com/ubilabs/esa-climate-from-space/commit/5a43ce26d7e7a15fa50cc771d4907f83cba7a23c))
+* **route:** correctly route legacy url to data view ([#2365](https://github.com/ubilabs/esa-climate-from-space/issues/2365)) ([82fef22](https://github.com/ubilabs/esa-climate-from-space/commit/82fef22a807cb8c1d3d6439c723b3b3f9171c52e))
+* story padding not available ([3809e5f](https://github.com/ubilabs/esa-climate-from-space/commit/3809e5fb4dc4fced0356df46445ed464db4a354b))
+* **story-markdown:** enhance iframe URL validation ([#2594](https://github.com/ubilabs/esa-climate-from-space/issues/2594)) ([58eca45](https://github.com/ubilabs/esa-climate-from-space/commit/58eca45b29b9dffcaf72e05876b90369b1fbcd57))
+* **time-slider:** calculate steps from timestamps of main layer ([#2018](https://github.com/ubilabs/esa-climate-from-space/issues/2018)) ([#2019](https://github.com/ubilabs/esa-climate-from-space/issues/2019)) ([#2020](https://github.com/ubilabs/esa-climate-from-space/issues/2020)) ([2b970eb](https://github.com/ubilabs/esa-climate-from-space/commit/2b970ebda67bbe6e7fb64026d3857b1c52d3f79c))
 ## [2.1.6](https://github.com/ubilabs/esa-climate-from-space/compare/v2.1.5...v2.1.6) (2026-12-14)
 
 
